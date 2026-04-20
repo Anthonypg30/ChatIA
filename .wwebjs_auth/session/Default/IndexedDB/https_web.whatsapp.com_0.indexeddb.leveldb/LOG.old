@@ -1,0 +1,99 @@
+2026/04/12-18:47:27.456 3b08 Reusing MANIFEST C:\Users\Anthony\Desktop\chatbot-venda\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/12-18:47:27.458 3b08 Recovering log #6543
+2026/04/12-18:47:27.471 3b08 Reusing old log C:\Users\Anthony\Desktop\chatbot-venda\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/006543.log 
+2026/04/12-18:47:28.714 3b08 Compacting 1@1 + 4@2 files
+2026/04/12-18:47:28.782 3b08 Generated table #6581@1: 35575 keys, 2204427 bytes
+2026/04/12-18:47:28.815 3b08 Generated table #6582@1: 4158 keys, 2135315 bytes
+2026/04/12-18:47:28.852 3b08 Generated table #6583@1: 16585 keys, 2126725 bytes
+2026/04/12-18:47:28.852 3b08 Compacted 1@1 + 4@2 files => 6466467 bytes
+2026/04/12-18:47:28.853 3b08 compacted to: files[ 0 0 54 0 0 0 0 ]
+2026/04/12-18:47:28.853 3b08 Delete type=2 #6457
+2026/04/12-18:47:28.853 3b08 Delete type=2 #6485
+2026/04/12-18:47:28.854 3b08 Delete type=2 #6531
+2026/04/12-18:47:28.854 3b08 Delete type=2 #6532
+2026/04/12-18:47:28.854 3b08 Delete type=2 #6548
+2026/04/12-18:47:46.599 ea4 Level-0 table #6585: started
+2026/04/12-18:47:46.633 ea4 Level-0 table #6585: 1201907 bytes OK
+2026/04/12-18:47:46.636 ea4 Delete type=0 #6543
+2026/04/12-18:48:31.270 3b08 Compacting 1@0 + 0@1 files
+2026/04/12-18:48:31.284 3b08 Generated table #6586@0: 16916 keys, 146891 bytes
+2026/04/12-18:48:31.293 3b08 Generated table #6587@0: 11049 keys, 355133 bytes
+2026/04/12-18:48:31.297 3b08 Generated table #6588@0: 1838 keys, 64621 bytes
+2026/04/12-18:48:31.300 3b08 Generated table #6589@0: 27 keys, 7781 bytes
+2026/04/12-18:48:31.300 3b08 Compacted 1@0 + 0@1 files => 574426 bytes
+2026/04/12-18:48:31.300 3b08 compacted to: files[ 0 4 54 0 0 0 0 ]
+2026/04/12-18:48:31.301 3b08 Compacting 1@1 + 10@2 files
+2026/04/12-18:48:31.351 3b08 Generated table #6590@1: 105262 keys, 2254617 bytes
+2026/04/12-18:48:31.411 3b08 Generated table #6591@1: 105333 keys, 2256742 bytes
+2026/04/12-18:48:31.458 3b08 Generated table #6592@1: 90637 keys, 2242028 bytes
+2026/04/12-18:48:31.503 3b08 Generated table #6593@1: 95296 keys, 2247125 bytes
+2026/04/12-18:48:31.547 3b08 Generated table #6594@1: 95254 keys, 2247488 bytes
+2026/04/12-18:48:31.596 3b08 Generated table #6595@1: 99776 keys, 2251825 bytes
+2026/04/12-18:48:31.644 3b08 Generated table #6596@1: 101479 keys, 2255093 bytes
+2026/04/12-18:48:31.690 3b08 Generated table #6597@1: 79647 keys, 2425316 bytes
+2026/04/12-18:48:31.729 3b08 Generated table #6598@1: 33874 keys, 2233172 bytes
+2026/04/12-18:48:31.771 3b08 Generated table #6599@1: 48246 keys, 2061537 bytes
+2026/04/12-18:48:31.771 3b08 Compacted 1@1 + 10@2 files => 22474943 bytes
+2026/04/12-18:48:31.772 3b08 compacted to: files[ 0 3 54 0 0 0 0 ]
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6549
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6550
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6551
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6552
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6553
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6554
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6555
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6556
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6557
+2026/04/12-18:48:31.772 3b08 Delete type=2 #6558
+2026/04/12-18:48:31.773 3b08 Delete type=2 #6585
+2026/04/12-18:48:31.773 3b08 Delete type=2 #6587
+2026/04/12-18:48:49.197 3b08 Compacting 1@1 + 11@2 files
+2026/04/12-18:48:49.226 3b08 Generated table #6600@1: 2221 keys, 2152847 bytes
+2026/04/12-18:48:49.249 3b08 Generated table #6601@1: 3481 keys, 2157795 bytes
+2026/04/12-18:48:49.265 3b08 Generated table #6602@1: 1796 keys, 2140360 bytes
+2026/04/12-18:48:49.284 3b08 Generated table #6603@1: 2670 keys, 2145997 bytes
+2026/04/12-18:48:49.311 3b08 Generated table #6604@1: 4580 keys, 2157878 bytes
+2026/04/12-18:48:49.357 3b08 Generated table #6605@1: 34161 keys, 2248180 bytes
+2026/04/12-18:48:49.410 3b08 Generated table #6606@1: 27579 keys, 2268142 bytes
+2026/04/12-18:48:49.465 3b08 Generated table #6607@1: 26871 keys, 2264692 bytes
+2026/04/12-18:48:49.506 3b08 Generated table #6608@1: 35533 keys, 2203352 bytes
+2026/04/12-18:48:49.522 3b08 Generated table #6609@1: 4351 keys, 2134920 bytes
+2026/04/12-18:48:49.525 3b08 Generated table #6610@1: 15 keys, 21552 bytes
+2026/04/12-18:48:49.525 3b08 Compacted 1@1 + 11@2 files => 21895715 bytes
+2026/04/12-18:48:49.525 3b08 compacted to: files[ 0 2 54 0 0 0 0 ]
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6571
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6572
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6573
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6574
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6575
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6576
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6577
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6578
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6579
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6581
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6582
+2026/04/12-18:48:49.526 3b08 Delete type=2 #6588
+2026/04/12-18:49:03.481 3b08 Compacting 1@1 + 10@2 files
+2026/04/12-18:49:03.517 3b08 Generated table #6611@1: 5177 keys, 2125874 bytes
+2026/04/12-18:49:03.545 3b08 Generated table #6612@1: 6355 keys, 2129613 bytes
+2026/04/12-18:49:03.567 3b08 Generated table #6613@1: 3693 keys, 2121373 bytes
+2026/04/12-18:49:03.605 3b08 Generated table #6614@1: 61489 keys, 2200052 bytes
+2026/04/12-18:49:03.661 3b08 Generated table #6615@1: 105672 keys, 2255923 bytes
+2026/04/12-18:49:03.713 3b08 Generated table #6616@1: 106052 keys, 2255500 bytes
+2026/04/12-18:49:03.763 3b08 Generated table #6617@1: 105698 keys, 2257698 bytes
+2026/04/12-18:49:03.815 3b08 Generated table #6618@1: 105621 keys, 2255417 bytes
+2026/04/12-18:49:03.866 3b08 Generated table #6619@1: 105979 keys, 2256655 bytes
+2026/04/12-18:49:03.915 3b08 Generated table #6620@1: 103062 keys, 2195453 bytes
+2026/04/12-18:49:03.915 3b08 Compacted 1@1 + 10@2 files => 22053558 bytes
+2026/04/12-18:49:03.915 3b08 compacted to: files[ 0 1 54 0 0 0 0 ]
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6559
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6560
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6561
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6562
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6563
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6564
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6565
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6566
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6567
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6568
+2026/04/12-18:49:03.916 3b08 Delete type=2 #6586

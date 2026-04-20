@@ -1,0 +1,74 @@
+{
+  "553182765693@c.us": {
+    "totalInputTokens": 1086,
+    "totalOutputTokens": 1168,
+    "totalTokens": 2254,
+    "custoEstimado": 0.012622499999999998,
+    "ultimaAtualizacao": "2026-04-12T21:49:57.172Z",
+    "historico": [
+      {
+        "data": "2026-04-12T19:10:32.043Z",
+        "inputTokens": 100,
+        "outputTokens": 150,
+        "totalTokens": 250,
+        "modelo": "groq"
+      },
+      {
+        "data": "2026-04-12T19:10:49.759Z",
+        "inputTokens": 100,
+        "outputTokens": 150,
+        "totalTokens": 250,
+        "modelo": "groq"
+      },
+      {
+        "data": "2026-04-12T19:12:25.619Z",
+        "inputTokens": 100,
+        "outputTokens": 150,
+        "totalTokens": 250,
+        "modelo": "groq"
+      },
+      {
+        "data": "2026-04-12T19:12:53.886Z",
+        "inputTokens": 100,
+        "outputTokens": 150,
+        "totalTokens": 250,
+        "modelo": "groq"
+      },
+      {
+        "data": "2026-04-12T19:18:32.850Z",
+        "inputTokens": 100,
+        "outputTokens": 150,
+        "totalTokens": 250,
+        "modelo": "groq"
+      },
+      {
+        "data": "2026-04-12T19:28:59.412Z",
+        "inputTokens": 100,
+        "outputTokens": 150,
+        "totalTokens": 250,
+        "modelo": "groq"
+      },
+      {
+        "data": "2026-04-12T19:29:33.087Z",
+        "inputTokens": 100,
+        "outputTokens": 150,
+        "totalTokens": 250,
+        "modelo": "groq"
+      },
+      {
+        "data": "2026-04-12T21:49:07.013Z",
+        "inputTokens": 121,
+        "outputTokens": 46,
+        "totalTokens": 167,
+        "modelo": "groq"
+      },
+      {
+        "data": "2026-04-12T21:49:57.172Z",
+        "inputTokens": 265,
+        "outputTokens": 72,
+        "totalTokens": 337,
+        "modelo": "groq"
+      }
+    ]
+  }
+}
